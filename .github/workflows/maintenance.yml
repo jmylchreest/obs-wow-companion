@@ -21,7 +21,7 @@ permissions:
 jobs:
   audit:
     if: ${{ !inputs.source_sha || inputs.source_sha == github.workflow_sha }}
-    runs-on: ${{ github.event_name != 'pull_request' && inputs.backend == 'arc' && 'obs-wow-companion-linux' || 'ubuntu-24.04' }}
+    runs-on: ${{ github.event_name != 'pull_request' && inputs.backend == 'arc' && 'lab-ubuntu-24.04' || 'ubuntu-24.04' }}
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
